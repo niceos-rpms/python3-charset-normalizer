@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ousret/charset_normalizer"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-charset-normalizer",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-charset-normalizer"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.3.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0a499b46510ae5ea17fbb030128db85b3c74b4fae89bc0958221edd1f1e49821"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c1bf6e905cec3d2ea713f9d1ac33548c5bd3889c1a5927d5a7d8181aee94fcf8"
+        }
+      ],
+      "purl": "pkg:rpm/python3-charset-normalizer@3.3.2-1",
+      "type": "library",
+      "version": "3.3.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f30c3cb33b24454a82faecaf01b19c18562b1e89558fb6c56de4d9118a032fd5"
+        }
+      ],
+      "name": "charset-normalizer-3.3.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/c/charset-normalizer/charset-normalizer-3.3.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "charset-normalizer-3.3.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "charset-normalizer",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-charset-normalizer"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-charset-normalizer"
+        }
+      ],
+      "purl": "pkg:pypi/charset-normalizer@3.3.2",
+      "type": "library",
+      "version": "3.3.2"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ousret/charset_normalizer"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-charset-normalizer",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-charset-normalizer"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.3.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "0a499b46510ae5ea17fbb030128db85b3c74b4fae89bc0958221edd1f1e49821"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c1bf6e905cec3d2ea713f9d1ac33548c5bd3889c1a5927d5a7d8181aee94fcf8"
+        }
+      ],
+      "purl": "pkg:rpm/python3-charset-normalizer@3.3.2-1",
+      "type": "library",
+      "version": "3.3.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

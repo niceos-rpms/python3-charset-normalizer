@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:ousret:charset_normalizer:*:*:*:*:*:*:*:*",
+      "reason": "github ousret/charset_normalizer"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-charset-normalizer:python3-charset-normalizer:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools"
+    ],
+    "Requires": [
+      "python3-setuptools"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/charset-normalizer@3.3.2",
+    "purl_rpm": "pkg:rpm/python3-charset-normalizer@3.3.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "charset-normalizer",
+      "version": "3.3.2"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c1bf6e905cec3d2ea713f9d1ac33548c5bd3889c1a5927d5a7d8181aee94fcf8",
+  "metadata_format": 2,
+  "package_dir": "python3-charset-normalizer",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-charset-normalizer.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "charset-normalizer-3.3.2.tar.gz",
+        "gost12": "3581ef13c4b5b7179644259c6e161617baf2e0708b660aa674257b5df203cabd",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "charset-normalizer-3.3.2.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/c/charset-normalizer/charset-normalizer-3.3.2.tar.gz",
+        "sha256": "f30c3cb33b24454a82faecaf01b19c18562b1e89558fb6c56de4d9118a032fd5",
+        "size": 104809,
+        "token": "https://files.pythonhosted.org/packages/source/c/charset-normalizer/charset-normalizer-3.3.2.tar.gz",
+        "wanted": "charset-normalizer-3.3.2.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.3.2-1",
+    "gost12": "394d6ac604d138c898028ef0773c26d66c39a43929a520defa40dc4865bcb94f",
+    "license": "MIT",
+    "name_tag": "python3-charset-normalizer",
+    "preprocessed_sha256": "a2216c0ce4e4b7ce6f6d73fa21b7dc3b95b881003eaf32edd6e92c336ceb7436",
+    "release": "1",
+    "sha256": "0a499b46510ae5ea17fbb030128db85b3c74b4fae89bc0958221edd1f1e49821",
+    "summary": "The Real First Universal Charset Detector (Python)",
+    "url": "https://github.com/ousret/charset_normalizer",
+    "version": "3.3.2"
+  },
+  "upstream_hints": {
+    "github": [
+      "ousret/charset_normalizer"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "github.com"
+    ]
+  }
+}

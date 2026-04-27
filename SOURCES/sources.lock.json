@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "charset-normalizer-3.3.2.tar.gz",
+      "gost12": "3581ef13c4b5b7179644259c6e161617baf2e0708b660aa674257b5df203cabd",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "charset-normalizer-3.3.2.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/c/charset-normalizer/charset-normalizer-3.3.2.tar.gz",
+      "sha256": "f30c3cb33b24454a82faecaf01b19c18562b1e89558fb6c56de4d9118a032fd5",
+      "size": 104809,
+      "token": "https://files.pythonhosted.org/packages/source/c/charset-normalizer/charset-normalizer-3.3.2.tar.gz",
+      "wanted": "charset-normalizer-3.3.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-charset-normalizer",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.3.2-1",
+    "name": "python3-charset-normalizer",
+    "release": "1",
+    "version": "3.3.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-charset-normalizer.spec",
+    "gost12": "394d6ac604d138c898028ef0773c26d66c39a43929a520defa40dc4865bcb94f",
+    "preprocessed_sha256": "a2216c0ce4e4b7ce6f6d73fa21b7dc3b95b881003eaf32edd6e92c336ceb7436",
+    "sha256": "0a499b46510ae5ea17fbb030128db85b3c74b4fae89bc0958221edd1f1e49821"
+  }
+}
